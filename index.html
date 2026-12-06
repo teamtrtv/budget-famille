@@ -201,6 +201,7 @@ select.srsel,select.ras{width:auto;max-width:100%;padding:2px 4px;font-size:.78r
 .hm-bd .ic{width:46px;height:46px;border-radius:50%;margin:0 auto 8px;display:grid;place-items:center;font-size:1.35rem;background:color-mix(in srgb,var(--acc) 16%,var(--card))}
 .hm-bd.lock{opacity:.45;filter:grayscale(1)}
 .hm-det>summary{list-style:none;cursor:pointer}.hm-det>summary::-webkit-details-marker{display:none}.hm-det>summary.hm-h::after{content:"▾";margin-left:8px;color:var(--mute)}.hm-det[open]>summary.hm-h::after{content:"▴"}
+.clf label{display:block;margin:0 0 8px}.clf input{width:100%;margin-top:4px}
 .hm-tip{margin-top:18px;padding:14px 16px;border-radius:18px;background:color-mix(in srgb,var(--acc) 8%,var(--card));font-size:.9rem}
 #fab{position:fixed;right:20px;bottom:24px;width:58px;height:58px;border-radius:50%;border:0;background:var(--acc);color:#fff;font-size:2rem;line-height:1;padding:0;box-shadow:0 10px 28px color-mix(in srgb,var(--acc) 45%,transparent);z-index:30;cursor:pointer}
 @media (max-width:760px){#fab{bottom:calc(84px + env(safe-area-inset-bottom,0px))}}
@@ -536,7 +537,7 @@ details summary{cursor:pointer;margin:6px 0}
       <p><b>Comment ajouter vite une opération ?</b><br>Avec le bouton « ＋ » en bas à droite de l’Accueil, de la Synthèse et des budgets : choisissez dépense ou revenu, saisissez le montant, un libellé, la date, le compte, la catégorie et le moyen de paiement. L’opération est ajoutée au budget du compte comme ligne ponctuelle, et pointée si elle est déjà passée. Les onglets « Virement » et « Épargner » créent un virement entre deux comptes, ou vers le compte Épargne avec le choix facultatif d’un support. Pour une opération récurrente ou un soin de santé, utilisez le formulaire complet du budget.</p>
       <p><b>Comment enregistrer un remboursement anticipé réel ?</b><br>Sur la page Dettes, avec le formulaire « Enregistrer un remboursement anticipé » (hors cadre de simulation) : choisissez la dette, le montant, la date, le compte et, si besoin, les indemnités payées. Le capital restant dû baisse à partir du mois du remboursement et la dépense est créée dans le budget du compte. Si la date est antérieure à votre dernière mise à jour du capital restant dû, la dépense est enregistrée mais le capital n’est pas modifié, car il tient déjà compte de ce remboursement. La liste des remboursements enregistrés permet de les supprimer. Sous un résultat de simulation, le bouton « Enregistrer ce scénario » pré-remplit ce formulaire (dette, montant, date, indemnités).</p>
       <p><b>Comment annuler une suppression ou une modification ?</b><br>Juste après une suppression (ligne, échéance, dette, support, objectif, bien, mouvement…) ou une modification depuis la fiche d’une opération, une notification affiche un bouton « Annuler » pendant quelques secondes. Un clic restaure l’état d’avant. Passé ce délai, l’annulation n’est plus possible ; l’export de sauvegarde (Réglages) reste le filet de sécurité.</p>
-      <h2>🏦 Importer un relevé bancaire</h2><p>Dans Réglages, choisissez le compte puis un fichier CSV exporté depuis votre banque (colonnes date, libellé, montant, ou débit / crédit). L’application cherche, pour chaque opération du relevé, une ligne prévue non pointée de même montant à ±10 jours près, puis vous propose de les pointer d’un clic. Rien n’est modifié avant votre validation et un bouton « Annuler » reste disponible quelques secondes.</p><h2>📄 Exports</h2><p>Dans Réglages, « Bilan en PDF » produit une page A4 paysage avec, pour un compte ou pour le foyer, les revenus et les dépenses par catégorie et par mois, les totaux, le solde du mois et la part déjà pointée. « Budget en CSV » donne le détail de chaque ligne, lisible dans Excel.</p><h2>🚀 Bien démarrer et rechercher</h2><p>Tant que le point 0, le jour de paie, les premières lignes et un premier pointage ne sont pas faits, l’accueil affiche un guide avec un bouton pour ajouter des lignes types (loyer, électricité, courses…), sans montant. Le champ « Chercher une ligne » au-dessus du budget filtre le tableau annuel, la vue Mois et la vue Jour par jour.</p><h2>💾 Sauvegarde et partage</h2>
+      <h2>🏦 Importer un relevé bancaire</h2><p>Dans Réglages, choisissez le compte puis un fichier CSV exporté depuis votre banque (colonnes date, libellé, montant, ou débit / crédit). L’application cherche, pour chaque opération du relevé, une ligne prévue non pointée de même montant à ±10 jours près, puis vous propose de les pointer d’un clic. Rien n’est modifié avant votre validation et un bouton « Annuler » reste disponible quelques secondes.</p><h2>☁️ Budget partagé à deux</h2><p>Sur l’adresse publiée de l’application, connectez-vous avec votre email et votre mot de passe (sur l’accueil ou dans Réglages). Les deux comptes du foyer partagent le même budget : chaque modification est envoyée automatiquement quelques secondes plus tard, et l’autre personne la reçoit à l’ouverture de l’application. Les données restent aussi sur l’appareil, donc l’application marche sans connexion. Si vous avez modifié chacun de votre côté hors connexion, l’application vous demande quelle version garder : pensez à sauvegarder la vôtre d’abord.</p><h2>📄 Exports</h2><p>Dans Réglages, « Bilan en PDF » produit une page A4 paysage avec, pour un compte ou pour le foyer, les revenus et les dépenses par catégorie et par mois, les totaux, le solde du mois et la part déjà pointée. « Budget en CSV » donne le détail de chaque ligne, lisible dans Excel.</p><h2>🚀 Bien démarrer et rechercher</h2><p>Tant que le point 0, le jour de paie, les premières lignes et un premier pointage ne sont pas faits, l’accueil affiche un guide avec un bouton pour ajouter des lignes types (loyer, électricité, courses…), sans montant. Le champ « Chercher une ligne » au-dessus du budget filtre le tableau annuel, la vue Mois et la vue Jour par jour.</p><h2>💾 Sauvegarde et partage</h2>
       <p>Les données restent dans le navigateur de cet appareil : elles ne sont pas synchronisées entre deux appareils et disparaissent si vous videz les données du navigateur. Cliquez sur « Télécharger un fichier de sauvegarde » (conseillé une fois par mois : l’accueil vous le rappelle). Pour restaurer ou transférer vers un autre appareil, utilisez « Charger un fichier ». L’affichage en texte à copier reste disponible ci-dessous.</p>
       <textarea id="bk" rows="4" style="width:100%;font:inherit;padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)" aria-label="Données de sauvegarde"></textarea>
       <p><button id="bdl">⬇️ Télécharger un fichier de sauvegarde</button> <label class="chip" style="cursor:pointer">⬆️ Charger un fichier<input id="bup" type="file" accept=".json,application/json" hidden></label></p><p><button id="bx">Afficher en texte</button> <button id="bi">Importer le texte</button> <span id="bm"></span></p>
@@ -1049,7 +1050,7 @@ function renderSet(){
   h+='<div class="card"><h2>💬 Encouragements</h2><label style="display:flex;gap:8px;align-items:center;color:var(--ink)"><input type="checkbox" data-co="1"'+(DB.coachOff?"":" checked")+' style="width:auto"> Afficher les messages d’encouragement</label></div>';
   h+='<div class="card"><h2>🏦 Importer un relevé bancaire</h2><p class="hint" style="margin:0 0 8px">Choisissez un compte puis un fichier CSV de votre banque. Les opérations du relevé sont rapprochées des lignes prévues (même montant, date à ±10 jours) pour être pointées en un clic.</p><div class="grow"><label>Compte<select id="csva">'+DB.accs.filter(function(a){return !a.sav}).map(function(a){return '<option value="'+DB.accs.indexOf(a)+'">'+esc(a.name)+'</option>'}).join("")+'</select></label><label>Fichier CSV<input id="csvf" type="file" accept=".csv,.txt,text/csv"></label></div><div id="csvr"></div></div>';
   h+='<div class="card"><h2>👤 Mode solo</h2><label style="display:flex;gap:8px;align-items:center;color:var(--ink)"><input type="checkbox" data-solo="1"'+(DB.solo?" checked":"")+' style="width:auto"> Je gère seul(e) : masquer le compte partenaire et le compte joint</label></div>';
-  h+='<div class="card"><h2>☁️ Synchroniser mes appareils</h2><p class="hint" style="margin:0 0 8px">Envoie une copie privée de vos données dans votre espace, pour les retrouver sur un autre appareil. À faire à la main : « Envoyer » sur l’appareil à jour, puis « Récupérer » sur l’autre.'+(DB.lastCloud?' Dernier envoi : '+new Date(DB.lastCloud).toLocaleString("fr-FR")+'.':'')+'</p><p style="margin:0"><button data-cl="push">⬆️ Envoyer vers le cloud</button> <button data-cl="pull">⬇️ Récupérer depuis le cloud</button></p><p id="cloudm" class="hint" style="margin:6px 0 0"></p></div>';
+  h+=cloudSetCard();
   h+='<div class="card"><h2>📤 Exporter le budget de l’année</h2><div class="grow" style="align-items:flex-end"><label>Compte<select id="expa"><option value="-1">Foyer (tous les comptes)</option>'+DB.accs.filter(function(a,i){return !a.sav&&vis(i)}).map(function(a){return '<option value="'+DB.accs.indexOf(a)+'">'+esc(a.name)+'</option>'}).join("")+'</select></label><button data-pdf="1">📄 Bilan en PDF</button><button data-exp="1">📤 Budget en CSV (Excel)</button></div></div>';
   $("setb").innerHTML=h;
 }
@@ -1385,7 +1386,7 @@ function renderHome(){
   });
   h+='<div class="hm-cols"><div class="hm-col">';
   h+='<div class="hm-top"><div><div class="hm-k">'+td.toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long"})+'</div><h1 class="hm-t">Bonjour 👋</h1></div><div class="hm-pill">🔥 '+streak+' mois clos</div></div>';
-  h+=mdAlert();h+=bkCard()+onbCard()+upCard();
+  h+=mdAlert();h+=cloudHomeCard()+bkCard()+onbCard()+upCard();
   h+='<div class="hm-grid"><div class="hm-card hm-soft"><svg width="84" height="84" viewBox="0 0 84 84" role="img" aria-label="'+p+' % des opérations pointées" style="flex:none"><circle cx="42" cy="42" r="34" fill="none" stroke-width="9" style="stroke:color-mix(in srgb,var(--acc) 18%,var(--card))"/><circle cx="42" cy="42" r="34" fill="none" stroke-width="9" stroke-linecap="round" stroke-dasharray="'+(p/100*213.6)+' 213.6" transform="rotate(-90 42 42)" style="stroke:var(--acc)"/><text x="42" y="47" text-anchor="middle" font-size="16" font-weight="800" style="fill:var(--acc)">'+p+'%</text></svg><div><div class="hm-k">Pointage du mois</div><div class="hm-big">'+dn+' / '+cn+'</div><div class="hm-sub">'+(cn-dn>0?'Plus que '+(cn-dn)+' à pointer':'Tout est pointé 🎉')+'</div></div></div>'
     +'<div class="hm-card hm-dark"><div class="hm-k" style="color:#b8b4d8">Prochaine paie</div>'+(nx?'<div class="hm-big">'+e0.format(nx.amt)+'</div><div class="hm-sub" style="color:#cfcbe8">'+cap(nx.dt.toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long"}))+'</div><button class="hm-btn" data-go="a'+nx.ai+'">Voir le budget</button>':'<div class="hm-sub" style="color:#cfcbe8;margin:6px 0">Renseignez votre jour de paie pour suivre vos échéances.</div><button class="hm-btn" data-go="a'+ids[0]+'">Configurer</button>')+'</div></div>';
   h+='<div class="hm-hero"><div class="hm-k" style="color:rgba(255,255,255,.85);position:relative;z-index:1">Reste à vivre · '+MONTHS[nm]+'</div><div class="hm-hero-n">'+e0.format(H[nm])+'</div><div class="hm-hbar"><button class="hm-play" data-go="a'+ids[0]+'" aria-label="Ouvrir le budget">→</button><div style="flex:1"><div class="hm-track"><div style="width:'+(el/tot*100)+'%"></div></div><div class="hm-hs">Jour '+el+' sur '+tot+' · du '+dl(ps)+' au '+dl(pe)+' · '+(cf[nm]?'clos':'prévu')+'</div></div></div></div>';
@@ -2197,14 +2198,9 @@ $("dty").innerHTML=DT.map(function(t){return"<option>"+t+"</option>"}).join("");
 /* ===== v5 : sauvegarde fichier, import CSV, démarrage, recherche ===== */
 function bkDownload(){
   var d=new Date(),name="budget-sauvegarde-"+d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate())+".json",data=JSON.stringify(DB);
-  var fb=function(){$("bk").value=data;toast("Copiez le texte dans Réglages et gardez-le en lieu sûr")};
-  if(!(window.claude&&claude.use)){fb();return}
-  claude.use("downloads").then(function(dl){
-    if(!dl){fb();return}
-    return dl.save({filename:name,data:data}).then(function(){
-      DB.lastBk=Date.now();NT=true;save();NT=0;toast("💾 Sauvegarde enregistrée");if(page==="home")renderHome();
-    },function(e){if(e&&e.code==="declined")return;fb()});
-  }).catch(fb);
+  saveFile(name,data).then(function(){
+    DB.lastBk=Date.now();NT=true;save();NT=0;toast("💾 Sauvegarde enregistrée");if(page==="home")renderHome();
+  },function(e){if(e&&e.code==="declined")return;$("bk").value=data;toast("Copiez le texte dans Réglages et gardez-le en lieu sûr")});
 }
 function hasData(){return DB.accs.some(function(a){return Object.keys(a.years).some(function(y){return a.years[y].lines.length>0})})||DB.debts.length>0||DB.pat.length>0}
 function bkCard(){
@@ -2363,7 +2359,6 @@ document.addEventListener("click",function(e){
   if(c.closest("[data-csvgo]"))csvApply();
   else if(c.closest("[data-bkdl]")){bkDownload()}
   else if(c.closest("[data-tpl]")){addTpl(+$("tplacc").value)}
-  else if(c.closest("[data-cl]")){var cb=c.closest("[data-cl]").getAttribute("data-cl");if(cb==="push")cloudPush();else cloudPull()}
   else if(c.closest("[data-exp]")){var xa=+$("expa").value;if(xa<0)toast("Choisissez un compte pour le CSV");else csvExport(xa)}
   else if(c.closest("[data-pdf]")){pdfExport(+$("expa").value)}
   else if(c.closest("[data-onboff]")){DB.onbOff=true;NT=true;save();NT=0;renderHome()}
@@ -2381,45 +2376,6 @@ $("qs").addEventListener("input",applyQS);
 
 /* ===== v6 : synchro cloud, mode solo, à venir, export CSV, graphique catégories ===== */
 function vis(i){return !(DB.solo&&(i===1||i===2))}
-var CL_N=40000;
-function cloudCtx(){
-  if(!(window.claude&&claude.use))return Promise.resolve(null);
-  return Promise.all([claude.use("db"),claude.use("user")]).then(function(r){
-    if(!r[0]||!r[1])return null;
-    return r[1].id().then(function(id){return id?{db:r[0],col:r[0].collection("data/users/"+id)}:null});
-  }).catch(function(){return null});
-}
-function cloudMsg(t){var b=$("cloudm");if(b)b.textContent=t}
-function cloudPush(){
-  cloudMsg("Envoi en cours…");
-  cloudCtx().then(function(c){
-    if(!c){cloudMsg("Synchronisation indisponible ici (connexion requise).");return}
-    var s=JSON.stringify(DB),parts=[],i;
-    for(i=0;i<s.length;i+=CL_N)parts.push(s.slice(i,i+CL_N));
-    return c.col.doc("budget-meta").get().then(function(m){
-      var old=m.exists?(m.data().n||0):0,p=Promise.resolve();
-      parts.forEach(function(x,k){p=p.then(function(){return c.col.doc("budget-c"+k).set({s:x})})});
-      p=p.then(function(){return c.col.doc("budget-meta").set({n:parts.length,at:Date.now(),len:s.length})});
-      for(var k=parts.length;k<old;k++)(function(k){p=p.then(function(){return c.col.doc("budget-c"+k).delete()})})(k);
-      return p;
-    }).then(function(){DB.lastCloud=Date.now();DB.lastBk=DB.lastBk||0;NT=true;save();NT=0;cloudMsg("✅ Données envoyées ("+parts.length+" bloc"+(parts.length>1?"s":"")+").")});
-  }).catch(function(e){cloudMsg("Échec de l’envoi : "+((e&&e.message)||"erreur"))});
-}
-function cloudPull(){
-  cloudMsg("Récupération en cours…");
-  cloudCtx().then(function(c){
-    if(!c){cloudMsg("Synchronisation indisponible ici (connexion requise).");return}
-    return c.col.doc("budget-meta").get().then(function(m){
-      if(!m.exists){cloudMsg("Rien dans le cloud pour l’instant : envoyez d’abord depuis l’autre appareil.");return}
-      var n=m.data().n,ps=[],k;
-      for(k=0;k<n;k++)ps.push(c.col.doc("budget-c"+k).get());
-      return Promise.all(ps).then(function(r){
-        var s=r.map(function(d){return d.exists?d.data().s:""}).join("");
-        $("bk").value=s;$("bi").onclick();cloudMsg("✅ Données récupérées ("+new Date(m.data().at).toLocaleString("fr-FR")+").");
-      });
-    });
-  }).catch(function(e){cloudMsg("Échec : "+((e&&e.message)||"erreur"))});
-}
 /* à venir */
 function upCard(){
   var kS=S,kY=Y,td=new Date(now.getFullYear(),now.getMonth(),now.getDate()),end=new Date(td.getTime()+7*864e5),L=[],e0=new Intl.NumberFormat("fr-FR",{style:"currency",currency:"EUR"});
@@ -2446,11 +2402,7 @@ function csvExport(ai){
     rows.push([l.label,l.type==="in"?"Revenu":"Dépense",l.cat].concat(l.a.map(nb)).concat([nb(t),l.d.filter(function(v,m){return v&&l.a[m]>0}).length]));
   });
   var data="﻿"+rows.map(function(r){return r.map(q).join(";")}).join("\r\n"),name="budget-"+a.name.replace(/[^\w-]+/g,"-")+"-"+y+".csv";
-  if(!(window.claude&&claude.use)){toast("Export indisponible ici");return}
-  claude.use("downloads").then(function(dl){
-    if(!dl){toast("Export indisponible ici");return}
-    return dl.save({filename:name,data:data}).then(function(){toast("📤 Export enregistré")},function(e){if(!e||e.code!=="declined")toast("Export impossible")});
-  }).catch(function(){toast("Export impossible")});
+  saveFile(name,data).then(function(){toast("📤 Export enregistré")},function(e){if(!e||e.code!=="declined")toast("Export impossible")});
 }
 /* graphique catégories (Synthèse) */
 var CCOL=["#1f6f66","#b4472f","#2b7bb9","#d19a2a","#7a5ab5","#4f9d5d","#c0577e","#8c9a9d","#3d5a80","#e07a5f","#6b8f71","#9c6644","#577590"];
@@ -2522,14 +2474,165 @@ function pdfExport(ai){
   doc.setFont("helvetica","normal");doc.setFontSize(7);doc.setTextColor(110,110,110);
   doc.text("Genere le "+new Date().toLocaleDateString("fr-FR")+" - les mois affichent les montants prevus par ligne ; 'Dont pointe' = deja verifie sur le releve.",L,204);
   var name="bilan-"+(ai<0?"foyer":DB.accs[ai].name.replace(/[^\w-]+/g,"-"))+"-"+yr0+".pdf";
-  if(!(window.claude&&claude.use)){toast("Export indisponible ici");return}
-  claude.use("downloads").then(function(dl){
-    if(!dl){toast("Export indisponible ici");return}
-    return dl.save({filename:name,data:doc.output("blob")}).then(function(){toast("📄 PDF enregistré")},function(e){if(!e||e.code!=="declined")toast("Export impossible")});
-  }).catch(function(){toast("Export impossible")});
+  saveFile(name,doc.output("blob")).then(function(){toast("📄 PDF enregistré")},function(e){if(!e||e.code!=="declined")toast("Export impossible")});
 }
 
-load();DB.accs.forEach(fix);if(!DB.debts)DB.debts=[];if(!DB.sup)DB.sup=[];if(!DB.mv)DB.mv=[];if(!DB.pat)DB.pat=[];DB.pat.forEach(function(p){if(p.asof==null)p.asof=dnow();if(p.rate==null)p.rate=0});if(!DB.ben)DB.ben=[{id:"b0",ai:0},{id:"b1",ai:1}];if(!DB.env)DB.env={};if(!DB.cmap)DB.cmap={};if(!DB.tgt)DB.tgt=[50,30,20];if(!DB.cpl)DB.cpl={sA:10,sB:10,fA:0,fB:0,meth:"prop",custom:[],post:{}};if(!DB.md)DB.md={dates:[],agenda:MDA.slice()};if(!DB.upd)DB.upd={};$("pct").innerHTML=PC.map(function(t){return"<option>"+t+"</option>"}).join("");$("svty").innerHTML=ST.map(function(t){return"<option>"+t[0]+"</option>"}).join("");S=DB.accs[0];applyTheme();(function(){var ta=$("bk"),pb=ta.nextElementSibling,pd=ta.previousElementSibling,h=pd.previousElementSibling,c=$("set-bk");[h,pd,ta,pb].forEach(function(n){c.appendChild(n)})})();go("home");
+/* ===== v8 : compte partagé Supabase (publié hors Claude) ===== */
+var SB_URL="https://kebaxatwdxdrghvlbfkf.supabase.co",SB_KEY="sb_publishable_RIL_1B9ePS1l3mqhHLFqqA_yZAGC4y8";
+var SB_LIBS=["https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js","https://unpkg.com/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"];
+var ON_CLAUDE=!!(window.claude&&window.claude.use),SB=null,CLAPPLY=false;
+var CL={on:false,user:null,hid:null,base:null,dirty:false,busy:false,msg:"",last:null,conf:null,timer:0,fails:0};
+function saveFile(name,data){
+  if(window.claude&&claude.use)return claude.use("downloads").then(function(dl){if(!dl)throw {code:"unavailable"};return dl.save({filename:name,data:data})});
+  try{
+    var b=data instanceof Blob?data:new Blob([data],{type:"text/plain"}),a=document.createElement("a");
+    a.href=URL.createObjectURL(b);a.download=name;document.body.appendChild(a);a.click();document.body.removeChild(a);
+    setTimeout(function(){URL.revokeObjectURL(a.href)},2000);return Promise.resolve({status:"saved"});
+  }catch(e){return Promise.reject({code:"unavailable"})}
+}
+function applyDB(o){
+  CLAPPLY=true;
+  try{
+    if(o.accs.length===3)o.accs.push(newSav());
+    DB=o;DB.accs.forEach(fix);
+    if(!DB.debts)DB.debts=[];if(!DB.sup)DB.sup=[];if(!DB.mv)DB.mv=[];if(!DB.pat)DB.pat=[];
+    DB.pat.forEach(function(p){if(p.asof==null)p.asof=dnow();if(p.rate==null)p.rate=0});
+    if(!DB.ben)DB.ben=[{id:"b0",ai:0},{id:"b1",ai:1}];if(!DB.env)DB.env={};if(!DB.cmap)DB.cmap={};if(!DB.tgt)DB.tgt=[50,30,20];
+    if(!DB.cpl)DB.cpl={sA:10,sB:10,fA:0,fB:0,meth:"prop",custom:[],post:{}};if(!DB.md)DB.md={dates:[],agenda:MDA.slice()};if(!DB.upd)DB.upd={};
+    S=DB.accs[AI]||DB.accs[0];
+    try{localStorage.setItem("budget-v4",JSON.stringify(DB))}catch(e){}
+    applyTheme();renderNav();go(page);
+  }finally{CLAPPLY=false}
+}
+function cloudSave(){try{localStorage.setItem("budget-cloud",JSON.stringify({base:CL.base,dirty:CL.dirty}))}catch(e){}}
+function cloudUi(){
+  if(page==="home")renderHome();else if(page==="set")renderSet();
+}
+function cloudErr(e){
+  var m=(e&&e.message)||String(e||"erreur");
+  if(typeof navigator!=="undefined"&&navigator.onLine===false)m="Hors connexion : vos modifications restent sur cet appareil.";
+  CL.msg="⚠️ "+m;
+}
+function cloudDirty(){
+  if(!CL.on||!CL.user||CLAPPLY)return;
+  CL.dirty=true;cloudSave();clearTimeout(CL.timer);
+  CL.timer=setTimeout(function(){cloudSync(false)},3000);
+}
+function cloudSync(first){
+  if(!CL.on||!CL.user||CL.busy)return Promise.resolve();
+  CL.busy=true;
+  var hp=CL.hid?Promise.resolve(CL.hid):SB.from("members").select("household_id").limit(1).then(function(r){
+    if(r.error)throw r.error;
+    if(!r.data||!r.data.length)throw new Error("Ce compte n'est rattaché à aucun foyer (étape 3 du script SQL).");
+    CL.hid=r.data[0].household_id;return CL.hid;
+  });
+  return hp.then(function(h){return SB.from("budget_data").select("data,updated_at").eq("household_id",h).single()}).then(function(r){
+    if(r.error)throw r.error;
+    var rem=r.data,empty=!rem.data||!rem.data.accs;
+    if(empty){CL.base=rem.updated_at;if(hasData()){return cloudPush()}CL.msg="Foyer vide : prêt à synchroniser";return}
+    if(rem.updated_at===CL.base){if(CL.dirty)return cloudPush();CL.msg="✅ À jour";CL.last=Date.now();CL.conf=null;return}
+    if(!CL.dirty&&!(CL.base==null&&hasData())){
+      applyDB(rem.data);CL.base=rem.updated_at;CL.dirty=false;cloudSave();CL.msg="✅ Mis à jour depuis le cloud";CL.last=Date.now();CL.conf=null;
+      toast("☁️ Budget mis à jour depuis le cloud");return;
+    }
+    CL.conf=rem;CL.msg="⚠️ Deux versions différentes : choisissez laquelle garder.";
+  }).catch(cloudErr).then(function(){CL.busy=false;cloudUi()});
+}
+function cloudPush(){
+  var snap=JSON.parse(JSON.stringify(DB));
+  return SB.from("budget_data").update({data:snap}).eq("household_id",CL.hid).eq("updated_at",CL.base).select("updated_at").then(function(r){
+    if(r.error)throw r.error;
+    if(!r.data||!r.data.length){
+      CL.fails++;
+      if(CL.fails>1){CL.fails=0;CL.msg="⚠️ Envoi refusé : une autre version existe. Utilisez « Synchroniser » pour choisir.";return}
+      CL.busy=false;return cloudSync(false);
+    }
+    CL.fails=0;CL.base=r.data[0].updated_at;CL.dirty=false;cloudSave();CL.msg="✅ Synchronisé";CL.last=Date.now();CL.conf=null;
+  });
+}
+function cloudKeep(which){
+  var rem=CL.conf;if(!rem)return;
+  if(which==="cloud"){applyDB(rem.data);CL.base=rem.updated_at;CL.dirty=false;cloudSave();CL.conf=null;CL.msg="✅ Version du cloud récupérée";cloudUi()}
+  else{CL.base=rem.updated_at;CL.dirty=true;CL.conf=null;cloudSave();CL.busy=false;cloudSync(false)}
+}
+function cloudLogin(box){
+  var em=box.querySelector("[data-clem]").value.trim(),pw=box.querySelector("[data-clpw]").value;CL.em=em;
+  if(!em||!pw){CL.msg="⚠️ Saisissez l'email et le mot de passe.";cloudUi();return}
+  CL.msg="Connexion…";cloudUi();
+  SB.auth.signInWithPassword({email:em,password:pw}).then(function(r){
+    if(r.error){CL.msg="⚠️ Connexion refusée : "+(r.error.message||"identifiants incorrects");cloudUi();return}
+    CL.user=r.data.user;CL.hid=null;CL.msg="";cloudSync(true);
+  }).catch(function(e){cloudErr(e);cloudUi()});
+}
+function cloudLogout(){
+  SB.auth.signOut().then(function(){CL.user=null;CL.hid=null;CL.conf=null;CL.msg="";cloudUi()});
+}
+function cloudBox(){
+  if(!CL.on)return "";
+  var h;
+  if(!CL.user){
+    h='<div class="clf"><label>Email<input data-clem type="email" autocomplete="username" inputmode="email" value="'+esc(CL.em||"")+'"></label><label>Mot de passe<input data-clpw type="password" autocomplete="current-password"></label><p style="margin:8px 0 0"><button class="add" data-cl2="login" style="padding:9px 16px">🔐 Se connecter</button></p>'+(CL.msg?'<p class="hint" style="margin:6px 0 0">'+esc(CL.msg)+'</p>':'')+'</div>';
+    return h;
+  }
+  h='<p style="margin:0 0 6px">Connecté : <b>'+esc(CL.user.email||"")+'</b></p>';
+  if(CL.msg)h+='<p class="hint" style="margin:0 0 6px">'+esc(CL.msg)+(CL.last?' ('+new Date(CL.last).toLocaleTimeString("fr-FR",{hour:"2-digit",minute:"2-digit"})+')':'')+(CL.dirty&&!CL.conf?' · modifications en attente':'')+'</p>';
+  if(CL.conf)h+='<div style="margin:6px 0"><button class="add" data-cl2="keepcloud" style="padding:8px 14px">☁️ Garder la version du cloud</button> <button data-cl2="keepmine">📱 Garder ma version (écrase le cloud)</button> <button data-cl2="bk">💾 Sauvegarder la mienne d\'abord</button></div>';
+  h+='<p style="margin:0"><button data-cl2="sync">🔄 Synchroniser maintenant</button> <button data-cl2="logout">Se déconnecter</button></p>';
+  return h;
+}
+function cloudHomeCard(){
+  if(!CL.on)return "";
+  if(!CL.user)return '<div class="hm-tip" style="margin:0 0 12px;border-left:4px solid var(--acc)"><b>☁️ Budget partagé</b><br>Connectez-vous pour retrouver le budget du foyer sur tous vos appareils.<div style="margin-top:8px">'+cloudBox()+'</div></div>';
+  if(CL.conf)return '<div class="hm-tip" style="margin:0 0 12px;border-left:4px solid var(--out)"><b>☁️ Deux versions différentes</b><div style="margin-top:8px">'+cloudBox()+'</div></div>';
+  if(CL.msg&&CL.msg.indexOf("⚠️")===0)return '<div class="hm-tip" style="margin:0 0 12px;border-left:4px solid var(--out)">☁️ '+esc(CL.msg)+' <button data-cl2="sync" style="padding:2px 10px;min-height:0">Réessayer</button></div>';
+  return '<p class="upd">☁️ '+esc(CL.dirty?"Modifications en attente d'envoi…":(CL.msg||"Connecté"))+'</p>';
+}
+function cloudSetCard(){
+  if(ON_CLAUDE)return '<div class="card"><h2>☁️ Budget partagé</h2><p class="hint" style="margin:0">Disponible uniquement dans la version publiée de l\'application (adresse GitHub Pages), pas dans cet aperçu.</p></div>';
+  if(!CL.on)return '<div class="card"><h2>☁️ Budget partagé</h2><p class="hint" style="margin:0">Le module de synchronisation n\'a pas pu se charger (connexion internet ?). Rechargez la page.</p></div>';
+  return '<div class="card"><h2>☁️ Budget partagé</h2><p class="hint" style="margin:0 0 8px">Les deux comptes du foyer voient et modifient le même budget. Les données restent aussi sur cet appareil et fonctionnent hors connexion ; elles sont envoyées automatiquement quelques secondes après chaque modification.</p>'+cloudBox()+'</div>';
+}
+function cloudLoad(i,done){
+  if(i>=SB_LIBS.length){done(false);return}
+  var s=document.createElement("script");
+  s.src=SB_LIBS[i];s.onload=function(){done(!!(window.supabase&&supabase.createClient))};s.onerror=function(){cloudLoad(i+1,done)};
+  document.head.appendChild(s);
+}
+function cloudBoot(){
+  if(ON_CLAUDE)return;
+  cloudLoad(0,function(ok){
+    if(!ok){cloudUi();return}
+    try{SB=supabase.createClient(SB_URL,SB_KEY,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:false}})}catch(e){return}
+    try{var m=JSON.parse(localStorage.getItem("budget-cloud")||"{}");CL.base=m.base||null;CL.dirty=!!m.dirty}catch(e){}
+    CL.on=true;
+    SB.auth.getSession().then(function(r){
+      CL.user=r.data&&r.data.session?r.data.session.user:null;
+      if(CL.user)cloudSync(true);else cloudUi();
+    }).catch(function(){cloudUi()});
+    document.addEventListener("visibilitychange",function(){
+      if(!CL.user)return;
+      if(document.hidden){if(CL.dirty&&!CL.conf){clearTimeout(CL.timer);cloudSync(false)}}
+      else cloudSync(false);
+    });
+    window.addEventListener("online",function(){if(CL.user)cloudSync(false)});
+  });
+}
+(function(){var f=window.save;window.save=function(){var r=f.apply(this,arguments);cloudDirty();return r}})();
+document.addEventListener("click",function(e){
+  var b=e.target.closest&&e.target.closest("[data-cl2]");if(!b)return;
+  var k=b.getAttribute("data-cl2");
+  if(k==="login")cloudLogin(b.closest(".clf"));
+  else if(k==="logout")cloudLogout();
+  else if(k==="sync"){CL.busy=false;cloudSync(false)}
+  else if(k==="keepcloud")cloudKeep("cloud");
+  else if(k==="keepmine")cloudKeep("mine");
+  else if(k==="bk")bkDownload();
+});
+document.addEventListener("keydown",function(e){
+  if(e.key==="Enter"&&e.target&&e.target.hasAttribute&&e.target.hasAttribute("data-clpw")){var bx=e.target.closest(".clf");if(bx)cloudLogin(bx)}
+});
+
+load();DB.accs.forEach(fix);if(!DB.debts)DB.debts=[];if(!DB.sup)DB.sup=[];if(!DB.mv)DB.mv=[];if(!DB.pat)DB.pat=[];DB.pat.forEach(function(p){if(p.asof==null)p.asof=dnow();if(p.rate==null)p.rate=0});if(!DB.ben)DB.ben=[{id:"b0",ai:0},{id:"b1",ai:1}];if(!DB.env)DB.env={};if(!DB.cmap)DB.cmap={};if(!DB.tgt)DB.tgt=[50,30,20];if(!DB.cpl)DB.cpl={sA:10,sB:10,fA:0,fB:0,meth:"prop",custom:[],post:{}};if(!DB.md)DB.md={dates:[],agenda:MDA.slice()};if(!DB.upd)DB.upd={};$("pct").innerHTML=PC.map(function(t){return"<option>"+t+"</option>"}).join("");$("svty").innerHTML=ST.map(function(t){return"<option>"+t[0]+"</option>"}).join("");S=DB.accs[0];applyTheme();(function(){var ta=$("bk"),pb=ta.nextElementSibling,pd=ta.previousElementSibling,h=pd.previousElementSibling,c=$("set-bk");[h,pd,ta,pb].forEach(function(n){c.appendChild(n)})})();go("home");cloudBoot();
 </script>
 </body>
 </html>
